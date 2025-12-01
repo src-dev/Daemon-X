@@ -11,67 +11,33 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\sjis2unicode.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbapp.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbfont.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbinput.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbresource.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbstopwatch.cpp" />
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbutil.cpp" />
-    <ClCompile Include="AppActions.cpp" />
-    <ClCompile Include="ContextMenu.cpp" />
-    <ClCompile Include="DebugPrint.cpp" />
-    <ClCompile Include="FileBrowserApp.cpp" />
-    <ClCompile Include="font_xpr.c" />
-    <ClCompile Include="FsUtil.cpp" />
-    <ClCompile Include="GfxPrims.cpp" />
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="OnScreenKeyboard.cpp" />
-    <ClCompile Include="PaneRenderer.cpp" />
-    <ClCompile Include="RXDKResolves.cpp" />
-    <ClCompile Include="xipslibUtil.cpp" />
-    <ClCompile Include="unzipLIBUtil.cpp" />
-    <ClCompile Include="unzipLIB\src\adler32.c" />
-    <ClCompile Include="unzipLIB\src\crc32.c" />
-    <ClCompile Include="unzipLIB\src\infback.c" />
-    <ClCompile Include="unzipLIB\src\inffast.c" />
-    <ClCompile Include="unzipLIB\src\inflate.c" />
-    <ClCompile Include="unzipLIB\src\inftrees.c" />
-    <ClCompile Include="unzipLIB\src\unzip.c" />
-    <ClCompile Include="unzipLIB\src\unzipLIB.cpp" />
-    <ClCompile Include="unzipLIB\src\zutil.c" />
-    <ClCompile Include="xipslib\xipslib.cpp" />
+    <ClInclude Include="debug.h" />
+    <ClInclude Include="futura_thin_ttf.h" />
+    <ClInclude Include="graphics.h" />
+    <ClInclude Include="input_manager.h" />
+    <ClInclude Include="math.h" />
+    <ClInclude Include="nuklear.h" />
+    <ClInclude Include="renderer.h" />
+    <ClInclude Include="sphere.h" />
+    <ClInclude Include="sphere_image.h" />
+    <ClInclude Include="stb_image.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="stdint.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="AppActions.h" />
-    <ClInclude Include="ContextMenu.h" />
-    <ClInclude Include="DebugPrint.h" />
-    <ClInclude Include="FileBrowserApp.h" />
-    <ClInclude Include="font_xpr.h" />
-    <ClInclude Include="FsUtil.h" />
-    <ClInclude Include="GfxPrims.h" />
-    <ClInclude Include="OnScreenKeyboard.h" />
-    <ClInclude Include="PaneModel.h" />
-    <ClInclude Include="PaneRenderer.h" />
-    <ClInclude Include="unzipLIBUtil.h" />
-    <ClInclude Include="unzipLIB\src\crc32.h" />
-    <ClInclude Include="unzipLIB\src\gzguts.h" />
-    <ClInclude Include="unzipLIB\src\inffast.h" />
-    <ClInclude Include="unzipLIB\src\inffixed.h" />
-    <ClInclude Include="unzipLIB\src\inflate.h" />
-    <ClInclude Include="unzipLIB\src\inftrees.h" />
-    <ClInclude Include="unzipLIB\src\unzip.h" />
-    <ClInclude Include="unzipLIB\src\unzipLIB.h" />
-    <ClInclude Include="unzipLIB\src\zconf.h" />
-    <ClInclude Include="unzipLIB\src\zlib.h" />
-    <ClInclude Include="unzipLIB\src\zutil.h" />
-    <ClInclude Include="xipslibUtil.h" />
-    <ClInclude Include="xipslib\xipslib.h" />
+    <ClCompile Include="debug.cpp" />
+    <ClCompile Include="graphics.cpp" />
+    <ClCompile Include="input_manager.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="math.cpp" />
+    <ClCompile Include="renderer.cpp" />
+    <ClCompile Include="sphere.cpp" />
+    <ClCompile Include="stdafx.cpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>16.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{ef5dc70c-a64a-44ee-8eae-3bdeff15d6df}</ProjectGuid>
+    <ProjectGuid>{07ac8d48-aef5-4bb9-884b-166c528d909f}</ProjectGuid>
     <RootNamespace>Daemon_X</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
     <ProjectName>Daemon-X</ProjectName>
@@ -80,7 +46,7 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v142</PlatformToolset>
+    <PlatformToolset>v143</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
@@ -103,7 +69,6 @@
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
-    <IncludePath>$(RXDK_LIBS)include</IncludePath>
     <ExternalIncludePath>$(RXDK_LIBS)include</ExternalIncludePath>
     <LibraryWPath />
     <SourcePath />
@@ -112,6 +77,7 @@
     <LibraryPath>$(RXDK_LIBS)lib</LibraryPath>
     <OutDir>$(ProjectDir)$(Configuration)\</OutDir>
     <LinkIncremental>false</LinkIncremental>
+    <IncludePath>$(VC_IncludePath);$(RXDK_LIBS)include</IncludePath>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
     <IncludePath>$(VC_IncludePath);$(RXDK_LIBS)include</IncludePath>
@@ -131,21 +97,19 @@
       <PreprocessorDefinitions>XBOX;_XBOX;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>false</ConformanceMode>
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
-      <AdditionalIncludeDirectories>$(ProjectDir)xipslib;$(ProjectDir)unzipLIB\src;C:\Program Files %28x86%29\Microsoft Xbox SDK\Samples\Xbox\Common\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir)unzipLIB\src;$(Project Dir)xipslib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <BufferSecurityCheck>false</BufferSecurityCheck>
-      <ExceptionHandling>false</ExceptionHandling>
+      <ExceptionHandling>Sync</ExceptionHandling>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
-      <AdditionalOptions>/arch:SSE /Zc:sizedDealloc- /Zc:threadSafeInit-</AdditionalOptions>
+      <AdditionalOptions>/arch:SSE %(AdditionalOptions)</AdditionalOptions>
       <SupportJustMyCode>false</SupportJustMyCode>
       <ControlFlowGuard>false</ControlFlowGuard>
-      <LanguageStandard>stdcpp17</LanguageStandard>
-      <EnableEnhancedInstructionSet>StreamingSIMDExtensions</EnableEnhancedInstructionSet>
-      <FloatingPointModel>Fast</FloatingPointModel>
+      <LanguageStandard>stdcpp20</LanguageStandard>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
       <GenerateDebugInformation>true</GenerateDebugInformation>
-      <AdditionalDependencies>xboxkrnl.lib;libcmtd.lib;xapilibd.lib;d3d8d.lib;d3dx8d.lib;xgraphicsd.lib;libcpmtd.lib</AdditionalDependencies>
+      <AdditionalDependencies>xboxkrnl.lib;libcmtd.lib;xapilibd.lib;d3d8d.lib;d3dx8d.lib;xgraphicsd.lib;dsoundd.lib;dmusicd.lib;xactengd.lib;xsndtrkd.lib;xvoiced.lib;xonlined.lib;xbdm.lib;xkbdd.lib</AdditionalDependencies>
       <IgnoreAllDefaultLibraries>true</IgnoreAllDefaultLibraries>
       <BaseAddress>
       </BaseAddress>
@@ -158,22 +122,11 @@
     <PostBuildEvent>
       <Message>Creating Xbox Image...</Message>
       <Command>"$(RXDK_LIBS)bin\patchSubsystem.exe" -i="$(OutDir)$(TargetFileName)" -s=0x000E
-COPY /Y "$(ProjectDir)titleimage.png" "$(OutDir)titleimage.png" &gt;NUL
-ECHO Texture MyTex &gt; "$(OutDir)titleimage.rdf"
-ECHO { &gt;&gt; "$(OutDir)titleimage.rdf"
-ECHO Source titleimage.png &gt;&gt; "$(OutDir)titleimage.rdf"
-ECHO Format D3DFMT_DXT1 &gt;&gt; "$(OutDir)titleimage.rdf"
-ECHO Width 128 &gt;&gt; "$(OutDir)titleimage.rdf"
-ECHO Height 128 &gt;&gt; "$(OutDir)titleimage.rdf"
-ECHO } &gt;&gt; "$(OutDir)titleimage.rdf"
-"$(RXDK_LIBS)bin\bundler.exe" "$(OutDir)titleimage.rdf" -o "$(OutDir)titleimage.xbx"
-DEL /q "$(OutDir)titleimage.rdf"
-DEL /q "$(OutDir)titleimage.h"
-"$(RXDK_LIBS)bin\imagebld.exe" /in:"$(OutDir)$(TargetFileName)" /out:"$(OutDir)$(TargetName).xbe" /nologo /stack:65536 /debug /nolibwarn /testid:"0xDAE420" /testname:"Daemon-X" /titleimage:"$(OutDir)titleimage.xbx" /defaultsaveimage:"$(OutDir)titleimage.xbx"
-MKDIR "$(OutDir)Build\$(ProjectName)" &gt;NUL 2&gt;&amp;1
-COPY /Y "$(OutDir)$(TargetName).xbe" "$(OutDir)Build\$(ProjectName)\default.xbe" &gt;NUL
-XCOPY /C /Q /I /E /S /Y /F "$(ProjectDir)Media\*" "$(OutDir)Build\$(ProjectName)" &gt;NUL 2&gt;NUL
-MKDIR "$(OutDir)XISO" &gt;NUL 2&gt;&amp;1
+"$(RXDK_LIBS)bin\imagebld.exe" /in:"$(OutDir)$(TargetFileName)" /out:"$(OutDir)$(TargetName).xbe" /nologo /stack:65536 /debug /nolibwarn
+MKDIR "$(OutDir)Build\$(ProjectName)"
+COPY /Y "$(OutDir)$(TargetName).xbe" "$(OutDir)Build\$(ProjectName)\default.xbe"
+XCOPY /I /E /S /Y /F "$(ProjectDir)Media\*" "$(OutDir)Build\$(ProjectName)"
+MKDIR "$(OutDir)XISO"
 "$(RXDK_LIBS)bin\xdvdfs.exe" pack "$(OutDir)Build\$(ProjectName)" "$(OutDir)XISO\$(ProjectName).iso"</Command>
     </PostBuildEvent>
   </ItemDefinitionGroup>

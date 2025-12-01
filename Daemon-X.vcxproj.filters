@@ -13,183 +13,69 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Media">
-      <UniqueIdentifier>{fd94aff1-7048-4168-966a-088e42b11ed6}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Common">
-      <UniqueIdentifier>{2d292162-8d7b-4f69-a9e9-6c727546bd1a}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="xipslib">
-      <UniqueIdentifier>{1b88a13d-7f8e-453c-ab80-ac546d3b2e56}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="unzipLIB">
-      <UniqueIdentifier>{310af676-5dbf-43d5-b879-5e69c7ff633e}</UniqueIdentifier>
-    </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="DebugPrint.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FileBrowserApp.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="FsUtil.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="GfxPrims.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="PaneRenderer.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="ContextMenu.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="font_xpr.c">
-      <Filter>Source Files</Filter>
-    </ClCompile>
-    <ClCompile Include="OnScreenKeyboard.cpp">
+    <ClInclude Include="renderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sphere.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="input_manager.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="math.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="futura_thin_ttf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="graphics.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="debug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="stdint.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="sphere_image.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="nuklear.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="input_manager.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="RXDKResolves.cpp">
+    <ClCompile Include="math.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\sjis2unicode.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbapp.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbinput.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbfont.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbutil.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbstopwatch.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="..\..\..\..\..\Program Files (x86)\Microsoft Xbox SDK\Samples\Xbox\Common\Src\xbresource.cpp">
-      <Filter>Common</Filter>
-    </ClCompile>
-    <ClCompile Include="AppActions.cpp">
+    <ClCompile Include="graphics.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="xipslib\xipslib.cpp">
-      <Filter>xipslib</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\inffast.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\inflate.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\inftrees.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\unzip.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\unzipLIB.cpp">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\zutil.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\adler32.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\crc32.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIB\src\infback.c">
-      <Filter>unzipLIB</Filter>
-    </ClCompile>
-    <ClCompile Include="unzipLIBUtil.cpp">
+    <ClCompile Include="debug.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="xipslibUtil.cpp">
+    <ClCompile Include="stdafx.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="OnScreenKeyboard.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="PaneModel.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="PaneRenderer.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="AppActions.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="ContextMenu.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="DebugPrint.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FileBrowserApp.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="font_xpr.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="FsUtil.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="GfxPrims.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="xipslib\xipslib.h">
-      <Filter>xipslib</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\inffast.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\inffixed.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\inflate.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\inftrees.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\unzip.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\unzipLIB.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\zconf.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\zlib.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\zutil.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\crc32.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIB\src\gzguts.h">
-      <Filter>unzipLIB</Filter>
-    </ClInclude>
-    <ClInclude Include="xipslibUtil.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="unzipLIBUtil.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
+    <ClCompile Include="renderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="sphere.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
