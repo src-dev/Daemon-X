@@ -60,8 +60,8 @@
 				NoLibWarn="TRUE"
 				TitleID="0xDAE420"
 				TitleName="Daemon-X"
-				TitleImage="$(ProjectDir)Daemon-X.xpr"
-				SaveGameImage="$(ProjectDir)Daemon-X.xpr"/>
+				TitleImage="$(ProjectDir)titleimage.xbx"
+				SaveGameImage="$(ProjectDir)titleimage.xbx"/>
 		</Configuration>
 		<Configuration
 			Name="Profile|Xbox"
@@ -310,6 +310,12 @@
 			<File
 				RelativePath=".\PaneRenderer.cpp">
 			</File>
+			<File
+				RelativePath=".\unzipLIBUtil.cpp">
+			</File>
+			<File
+				RelativePath=".\xipslibUtil.cpp">
+			</File>
 		</Filter>
 		<Filter
 			Name="Header Files"
@@ -344,6 +350,12 @@
 			</File>
 			<File
 				RelativePath=".\PaneRenderer.h">
+			</File>
+			<File
+				RelativePath=".\unzipLIBUtil.h">
+			</File>
+			<File
+				RelativePath=".\xipslibUtil.h">
 			</File>
 		</Filter>
 		<Filter
